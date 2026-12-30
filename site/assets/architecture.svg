@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" fill="none">
+  <rect width="1120" height="340" fill="#101829"/>
+  <rect x="16" y="16" width="1088" height="308" stroke="#2c3e66" stroke-width="1.5"/>
+  <text x="42" y="54" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="800">iranrouter-ai-sdk-provider — Request &amp; Security Architecture</text>
+  <text x="42" y="76" fill="#8fb0ee" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">HTTPS-only · ir- key redaction · :free plan guard · zero runtime core dependencies</text>
+
+  <g transform="translate(42 108)">
+    <rect width="230" height="176" fill="#17233b" stroke="#4c78c2" stroke-width="1.5"/>
+    <rect width="230" height="34" fill="#27457f"/>
+    <text x="115" y="22" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">1. Next.js / Node App</text>
+    <text x="16" y="64" fill="#e8ecf5" font-family="ui-monospace, monospace" font-size="12.5">generateText()</text>
+    <text x="16" y="88" fill="#e8ecf5" font-family="ui-monospace, monospace" font-size="12.5">streamText()</text>
+    <text x="16" y="112" fill="#e8ecf5" font-family="ui-monospace, monospace" font-size="12.5">generateObject(Zod)</text>
+    <text x="16" y="136" fill="#e8ecf5" font-family="ui-monospace, monospace" font-size="12.5">tool() + stepCountIs()</text>
+    <text x="16" y="160" fill="#8fb0ee" font-family="ui-monospace, monospace" font-size="11.5">Edge / Node 20+ / Bun</text>
+  </g>
+
+  <path d="M272 196 H322" stroke="#f0a35e" stroke-width="2.5"/>
+  <polygon points="322,190 334,196 322,202" fill="#f0a35e"/>
+
+  <g transform="translate(334 108)">
+    <rect width="286" height="176" fill="#17233b" stroke="#c7682b" stroke-width="1.8"/>
+    <rect width="286" height="34" fill="#c7682b"/>
+    <text x="143" y="22" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">2. iranrouter-ai-sdk-provider</text>
+    <text x="16" y="62" fill="#f0a35e" font-family="ui-monospace, monospace" font-size="12">• normalizeBaseUrl (/v1 HTTPS)</text>
+    <text x="16" y="86" fill="#f0a35e" font-family="ui-monospace, monospace" font-size="12">• validateApiKey (ir- prefix)</text>
+    <text x="16" y="110" fill="#f0a35e" font-family="ui-monospace, monospace" font-size="12">• resolvePlanModels (free/paid)</text>
+    <text x="16" y="134" fill="#e8ecf5" font-family="ui-monospace, monospace" font-size="12">• explainHttpError + redact</text>
+    <text x="16" y="158" fill="#e8ecf5" font-family="ui-monospace, monospace" font-size="12">• sanitizeTelemetryMetadata</text>
+  </g>
+
+  <path d="M620 196 H670" stroke="#8fb0ee" stroke-width="2.5"/>
+  <polygon points="670,190 682,196 670,202" fill="#8fb0ee"/>
+
+  <g transform="translate(682 108)">
+    <rect width="194" height="176" fill="#17233b" stroke="#4c78c2" stroke-width="1.5"/>
+    <rect width="194" height="34" fill="#27457f"/>
+    <text x="97" y="22" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">3. IranRouter API</text>
+    <text x="97" y="76" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="13" font-weight="700">iranrouter.com/v1</text>
+    <text x="97" y="106" text-anchor="middle" fill="#8fb0ee" font-family="ui-monospace, monospace" font-size="12">Bearer ir-***</text>
+    <text x="97" y="134" text-anchor="middle" fill="#c8d4ec" font-family="ui-sans-serif, sans-serif" font-size="12">OpenAI-Compatible</text>
+    <text x="97" y="158" text-anchor="middle" fill="#5cd094" font-family="ui-sans-serif, sans-serif" font-size="12">Rial Billing · No VPN</text>
+  </g>
+
+  <path d="M876 150 H916 M876 196 H916 M876 242 H916" stroke="#5cd094" stroke-width="2"/>
+  <polygon points="916,145 926,150 916,155" fill="#5cd094"/>
+  <polygon points="916,191 926,196 916,201" fill="#5cd094"/>
+  <polygon points="916,237 926,242 916,247" fill="#5cd094"/>
+
+  <g transform="translate(926 116)" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">
+    <rect width="152" height="44" fill="#1b2c4c" stroke="#5cd094"/>
+    <text x="76" y="27" text-anchor="middle" fill="#ffffff">DeepSeek / Free</text>
+    <rect y="58" width="152" height="44" fill="#1b2c4c" stroke="#8fb0ee"/>
+    <text x="76" y="85" text-anchor="middle" fill="#ffffff">Claude / GPT</text>
+    <rect y="116" width="152" height="44" fill="#1b2c4c" stroke="#f0a35e"/>
+    <text x="76" y="143" text-anchor="middle" fill="#ffffff">Gemini / 570+</text>
+  </g>
+</svg>
