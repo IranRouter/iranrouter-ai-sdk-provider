@@ -25,7 +25,7 @@
   </g>
   <text x="154" y="99" fill="#f0a35e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">VERCEL AI SDK + NEXT.JS APP ROUTER</text>
   <text x="154" y="138" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="38" font-weight="800">iranrouter-ai-sdk-provider</text>
-  <text x="68" y="190" fill="#c8d4ec" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18">Zero-core-dependency TypeScript/ESM provider, plan-aware profiles, and security guards for iranrouter.com</text>
+  <text x="68" y="190" fill="#c8d4ec" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15.5">Zero-dep TypeScript/ESM provider, plan guards &amp; Next.js templates for iranrouter.com</text>
   <g transform="translate(68 220)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">
     <rect width="142" height="32" fill="#27457f" stroke="#8fb0ee" stroke-opacity="0.45"/>
     <text x="71" y="21" text-anchor="middle" fill="#ffffff">Zero Core Deps</text>
